@@ -15,7 +15,7 @@ Solo el **dueño** de la lista puede modificarla (validado con `has_one = dueno`
 
 ## Program ID (Devnet)
 ```
-PEGA_AQUI_TU_PROGRAM_ID
+FKekJcXQKw1xcTiZkqdM2YqDcs4Lxo9sf9Y8ZDuzRFFz
 ```
 
 ## Cuenta guardada en la blockchain (`Lista`)
@@ -42,7 +42,7 @@ Total: 2
 Completadas: 1
 ```
 
-*(Aquí van las capturas de pantalla: build, deploy y ejecución del cliente)*
+![Evidencia](evidencia.png)
 
 ## Autor
-TU NOMBRE COMPLETO
+ALEJANDRO ESTEBAN SALVADOR
