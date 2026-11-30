@@ -1,7 +1,7 @@
 use anchor_lang::prelude::*;
 
 // IMPORTANTE: reemplaza este ID por tu Program ID real de Devnet
-declare_id!("11111111111111111111111111111111");
+declare_id!("FKekJcXQKw1xcTiZkqdM2YqDcs4Lxo9sf9Y8ZDuzRFFz");
 
 #[program]
 pub mod mini_tareas {
