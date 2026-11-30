@@ -5,7 +5,7 @@ resolution = true
 skip-lint = false
 
 [programs.devnet]
-mini_tareas = "11111111111111111111111111111111"
+mini_tareas = "FKekJcXQKw1xcTiZkqdM2YqDcs4Lxo9sf9Y8ZDuzRFFz"
 
 [registry]
 url = "https://api.apr.dev"
